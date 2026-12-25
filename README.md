@@ -11,6 +11,3 @@
 ```bash
 sudo dnf install ./yandex-music-*.rpm
 
-## Удаление
-```bash
-sudo dnf remove yandex-music
